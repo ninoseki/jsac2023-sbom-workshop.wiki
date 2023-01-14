@@ -1,12 +1,12 @@
 # JSAC2023 SBOM Workshop
 
-- [Objectives](./docs/objectives.md)
-- [Timetable](./docs/timetable.md)
-- [Setup](./docs/setup.md)
-- [Lectures](./docs/lectures/index.md)
-- [Challenges](./docs/challenges/index.md)
-- [Troubleshooting](./docs/troubleshooting.md)
-- [References](./docs/references.md)
+- [Objectives](https://github.com/ninoseki/jsac2023-sbom-workshop/blob/main/docs/objectives.md)
+- [Timetable](https://github.com/ninoseki/jsac2023-sbom-workshop/blob/main/docs/timetable.md)
+- [Setup](https://github.com/ninoseki/jsac2023-sbom-workshop/blob/main/docs/setup.md)
+- [Lectures](https://github.com/ninoseki/jsac2023-sbom-workshop/blob/main/docs/lectures/index.md)
+- [Challenges](https://github.com/ninoseki/jsac2023-sbom-workshop/blob/main/docs/challenges/index.md)
+- [Troubleshooting](https://github.com/ninoseki/jsac2023-sbom-workshop/blob/main/docs/troubleshooting.md)
+- [References](https://github.com/ninoseki/jsac2023-sbom-workshop/blob/main/docs/references.md)
 
 ## Acknowledgements
 
